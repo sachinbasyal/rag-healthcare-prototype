@@ -1,0 +1,16 @@
+qid,question,gold_sources
+1,"What checklist items are required for medical necessity packages?","template_medical_necessity_checklist.md::p1::c0"
+2,"What is the appeal resolution timeline?","policy_appeals_and_grievances.md::p1::c0"
+3,"What are prior authorization denial reasons?","policy_claim_denials.md::p1::c2"
+4,"Which services require prior authorization?",
+5,"What is the standard claim submission deadline after date of service?",
+6,"What are the top reasons a claim is denied?",
+7,"How long does the first-level appeal review take?",
+8,"What documents are required for a medical necessity review?",
+9,"When is an out-of-network exception allowed?",
+10,"What is the escalation path for urgent provider disputes?",
+11,"Who can submit an appeal on behalf of a member?",
+12,"Which denial code indicates missing prior authorization?",
+13,"What is the difference between grievance and appeal?",
+14,"What is the timeline for acknowledging an appeal receipt?",
+15,"What happens if claim data is incomplete at intake?",

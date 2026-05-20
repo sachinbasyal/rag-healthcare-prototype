@@ -1,0 +1,11 @@
+faiss-cpu
+sentence-transformers
+pandas
+numpy
+pypdf
+python-docx
+tqdm
+mlflow
+streamlit
+python-dotenv
+ollama
