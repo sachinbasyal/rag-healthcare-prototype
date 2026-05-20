@@ -64,8 +64,6 @@ python -m pip install -r requirements.txt
     python src/ingest.py --input_dir data/raw --out artifacts/raw_records.parquet
 
 #### 2) Chunk
-    python src/chunk.py --input artifacts/raw_records.parquet --out artifacts/chunks.parquet --chunk_size 1200 --overlap 250
-    -OR-
     python src/chunk.py --input artifacts/raw_records.parquet --out artifacts/chunks.parquet --chunk_size 900 --overlap 150
 
 #### 3) Embed + Index
